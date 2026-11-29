@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PicParcel 개인정보처리방침</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="/">PicParcel</a>
+  <nav><a href="/privacy/">개인정보처리방침</a><a href="/terms/">이용약관</a><a href="/support/">지원</a></nav>
+</header>
+<main>
+<p class="lang"><a href="#en">English</a></p>
+
+<h1>개인정보처리방침</h1>
+<p class="meta">시행일: 2026년 11월 29일 · 문의: <a href="mailto:support@shinjinho.com">support@shinjinho.com</a></p>
+
+<h2>1. 개발자 서버가 없습니다</h2>
+<p>PicParcel에는 개발자가 운영하는 서버가 없습니다. 사진, 계정 정보, 사용 기록을 개발자에게 보내지 않으며 광고·분석·추적 도구를 쓰지 않습니다.</p>
+
+<h2>2. 처리하는 정보와 목적</h2>
+<table>
+<tr><th>정보</th><th>어디에서</th><th>목적</th><th>보내는 곳</th></tr>
+<tr><td>사진·동영상과 메타데이터(촬영일, 위치, 파일 이름)</td><td>iPhone 사진 보관함, 사용자가 고른 Google Takeout 파일</td><td>사용자가 연결한 Google 계정의 Google 포토에 업로드</td><td>사용자의 Google 포토</td></tr>
+<tr><td>Google 계정 ID, 이메일, 이름, 프로필 사진</td><td>Google 로그인</td><td>업로드할 계정 구분과 표시</td><td>보내지 않음(기기에만 저장)</td></tr>
+<tr><td>Google 인증 토큰</td><td>Google 로그인</td><td>사용자 대신 Google API 호출</td><td>Google</td></tr>
+<tr><td>업로드 기록, Google 미디어 ID</td><td>앱</td><td>이미 올린 사진 구분, 중복 업로드 방지</td><td>보내지 않음</td></tr>
+<tr><td>Google 저장공간 사용량</td><td>Google Drive API</td><td>설정 화면에 계정별 사용량 표시</td><td>보내지 않음</td></tr>
+<tr><td>사진 위치 좌표</td><td>사진 메타데이터</td><td>사진 정보 화면의 주소 표시</td><td>Apple(주소 변환)</td></tr>
+</table>
+<p>사진 분류(검색용 라벨)는 iPhone 안에서만 처리하며 외부로 보내지 않습니다.</p>
+
+<h2>3. Google 사용자 데이터</h2>
+<p>PicParcel은 Google 로그인(OpenID, 이메일, 프로필)과 함께 다음 Google 권한을 요청합니다.</p>
+<ul>
+  <li><code>photoslibrary.appendonly</code>: Google 포토에 사진을 올리고 PicParcel 앨범을 만듭니다.</li>
+  <li><code>photoslibrary.readonly.appcreateddata</code>: PicParcel이 올린 항목만 다시 조회합니다.</li>
+  <li><code>photoslibrary.edit.appcreateddata</code>: PicParcel이 만든 앨범에서 항목을 빼서 복원합니다.</li>
+  <li><code>drive.appdata</code>: 저장공간 사용량을 읽습니다. 파일을 만들거나 읽지 않습니다.</li>
+</ul>
+<p>PicParcel의 Google API 정보 사용 및 다른 앱으로의 전송은 제한적 사용(Limited Use) 요구사항을 포함한 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 서비스 사용자 데이터 정책</a>을 따릅니다. Google 사용자 데이터를 광고에 쓰거나 다른 사람에게 판매·전송하지 않으며, 사람이 열람하지 않습니다. AI·머신러닝 모델 학습에도 쓰지 않습니다.</p>
+<p>Google 포토 미리보기 이미지는 메모리에만 최대 60분 보관하고 기기에 저장하지 않습니다.</p>
+
+<h2>4. 기기에 저장하는 정보</h2>
+<ul>
+  <li>사진 목록, 업로드 기록, 설정: 앱 데이터베이스</li>
+  <li>원본 삭제 대비 저용량 미리보기(사용자가 켠 경우), Takeout에서 꺼낸 원본: 앱 저장공간</li>
+  <li>Google 인증 정보: iOS 키체인</li>
+  <li>숨긴 사진: 기기에서 암호화하여 저장</li>
+</ul>
+<p>이 정보는 앱을 삭제하면 함께 지워집니다. iOS 백업에 포함될 수 있습니다.</p>
+
+<h2>5. 보관과 삭제</h2>
+<ul>
+  <li>설정에서 계정 연결을 해제하면 기기에 저장된 인증 토큰과 그 계정의 기록을 지우고 Google에 권한 폐기를 요청합니다. 폐기를 확인하지 못하면 앱에서 안내합니다.</li>
+  <li>Google 포토에 올린 사진은 사용자의 Google 계정에 남습니다. Google 포토 앱이나 웹에서 삭제할 수 있습니다.</li>
+  <li>Google 계정의 <a href="https://myaccount.google.com/connections">타사 연결 관리</a>에서 PicParcel 권한을 언제든 취소할 수 있습니다.</li>
+</ul>
+
+<h2>6. 아동</h2>
+<p>PicParcel은 아동을 대상으로 하지 않습니다.</p>
+
+<h2>7. 변경</h2>
+<p>이 방침을 바꾸면 이 페이지에 시행일과 함께 게시합니다.</p>
+
+<hr id="en">
+
+<h1>Privacy Policy</h1>
+<p class="meta">Effective: November 29, 2026 · Contact: <a href="mailto:support@shinjinho.com">support@shinjinho.com</a></p>
+
+<h2>1. No developer server</h2>
+<p>PicParcel has no server run by the developer. It does not send your photos, account information or usage history to the developer, and it uses no advertising, analytics or tracking tools.</p>
+
+<h2>2. Information processed and why</h2>
+<table>
+<tr><th>Information</th><th>Source</th><th>Purpose</th><th>Sent to</th></tr>
+<tr><td>Photos, videos and their metadata (capture date, location, file name)</td><td>iPhone photo library, Google Takeout files you select</td><td>Upload to Google Photos in the Google account you connected</td><td>Your Google Photos</td></tr>
+<tr><td>Google account ID, email, name, profile picture</td><td>Google Sign-In</td><td>Identify and display the destination account</td><td>Not sent (stored on device only)</td></tr>
+<tr><td>Google authorization tokens</td><td>Google Sign-In</td><td>Call Google APIs on your behalf</td><td>Google</td></tr>
+<tr><td>Upload records, Google media item IDs</td><td>The app</td><td>Know which photos are uploaded, prevent duplicates</td><td>Not sent</td></tr>
+<tr><td>Google storage usage</td><td>Google Drive API</td><td>Show per-account usage in Settings</td><td>Not sent</td></tr>
+<tr><td>Photo location coordinates</td><td>Photo metadata</td><td>Show an address in photo details</td><td>Apple (reverse geocoding)</td></tr>
+</table>
+<p>Photo classification (search labels) runs entirely on the iPhone and is never sent anywhere.</p>
+
+<h2>3. Google user data</h2>
+<p>Along with Google Sign-In (OpenID, email, profile), PicParcel requests these Google scopes:</p>
+<ul>
+  <li><code>photoslibrary.appendonly</code>: upload photos to Google Photos and create the PicParcel album.</li>
+  <li><code>photoslibrary.readonly.appcreateddata</code>: look up only the items PicParcel uploaded.</li>
+  <li><code>photoslibrary.edit.appcreateddata</code>: remove items from albums PicParcel created when restoring them.</li>
+  <li><code>drive.appdata</code>: read storage usage. PicParcel does not create or read any files.</li>
+</ul>
+<p>PicParcel's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. Google user data is never used for advertising, sold or transferred to others, read by humans, or used to train AI or machine learning models.</p>
+<p>Google Photos preview images are kept in memory for at most 60 minutes and never written to the device.</p>
+
+<h2>4. Information stored on the device</h2>
+<ul>
+  <li>Photo list, upload records and settings: the app database</li>
+  <li>Low-resolution previews kept in case originals are deleted (if you turn this on) and originals extracted from Takeout: app storage</li>
+  <li>Google credentials: the iOS Keychain</li>
+  <li>Hidden photos: encrypted on the device</li>
+</ul>
+<p>This information is deleted when you delete the app. It may be included in iOS backups.</p>
+
+<h2>5. Retention and deletion</h2>
+<ul>
+  <li>Disconnecting an account in Settings deletes its stored tokens and records from the device and asks Google to revoke access. If revocation cannot be confirmed, the app tells you.</li>
+  <li>Photos uploaded to Google Photos stay in your Google account. You can delete them in the Google Photos app or on the web.</li>
+  <li>You can revoke PicParcel's access at any time under <a href="https://myaccount.google.com/connections">Third-party connections</a> in your Google Account.</li>
+</ul>
+
+<h2>6. Children</h2>
+<p>PicParcel is not directed at children.</p>
+
+<h2>7. Changes</h2>
+<p>If this policy changes, the new version will be posted on this page with its effective date.</p>
+</main>
+<footer>© 2026 Shin Jinho · <a href="mailto:support@shinjinho.com">support@shinjinho.com</a></footer>
+</body>
+</html>
