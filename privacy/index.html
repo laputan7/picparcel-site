@@ -15,7 +15,7 @@
 <p class="lang"><a href="#en">English</a></p>
 
 <h1>개인정보처리방침</h1>
-<p class="meta">시행일: 2026년 12월 10일 · 문의: <a href="mailto:support@shinjinho.com">support@shinjinho.com</a></p>
+<p class="meta">시행일: 2026년 12월 11일 · 문의: <a href="mailto:support@shinjinho.com">support@shinjinho.com</a></p>
 
 <h2>1. 개발자 서버가 없습니다</h2>
 <p>PicParcel에는 개발자가 운영하는 서버가 없습니다. 사진, 계정 정보, 사용 기록을 개발자에게 보내지 않으며 광고·분석·추적 도구를 쓰지 않습니다.</p>
@@ -52,23 +52,33 @@
 </ul>
 <p>이 정보는 앱을 삭제하면 함께 지워집니다. iOS 백업에 포함될 수 있습니다.</p>
 
-<h2>5. 보관과 삭제</h2>
+<h2>5. 데이터 보호</h2>
+<ul>
+  <li>PicParcel은 자체 서버가 없습니다. Google 사용자 데이터는 사용자의 iPhone과 Google 사이에서만 오가며 개발자나 제3자에게 전송되지 않습니다.</li>
+  <li>Google과의 모든 통신은 HTTPS(TLS)로 암호화합니다.</li>
+  <li>Google 인증 토큰은 iOS 키체인에 이 기기 전용(다른 기기로 옮겨지지 않음)으로 저장하고, 기기를 처음 잠금 해제하기 전에는 읽을 수 없습니다.</li>
+  <li>앱이 기기에 쓰는 파일은 iOS 데이터 보호(기기 암호와 연동된 암호화)로 보호합니다. Google 포토에서 받은 이미지와 동영상은 메모리에만 두고 파일로 쓰지 않습니다.</li>
+  <li>숨긴 사진은 AES-GCM으로 암호화하고, 키는 Secure Enclave로 보호합니다.</li>
+  <li>앱 로그에는 인증 토큰이나 사진 내용을 기록하지 않습니다.</li>
+</ul>
+
+<h2>6. 보관과 삭제</h2>
 <ul>
   <li>설정에서 계정 연결을 해제하면 기기에 저장된 인증 토큰과 그 계정의 기록을 지우고 Google에 권한 폐기를 요청합니다. 폐기를 확인하지 못하면 앱에서 안내합니다.</li>
   <li>Google 포토에 올린 사진은 사용자의 Google 계정에 남습니다. Google 포토 앱이나 웹에서 삭제할 수 있습니다.</li>
   <li>Google 계정의 <a href="https://myaccount.google.com/connections">타사 연결 관리</a>에서 PicParcel 권한을 언제든 취소할 수 있습니다.</li>
 </ul>
 
-<h2>6. 아동</h2>
+<h2>7. 아동</h2>
 <p>PicParcel은 아동을 대상으로 하지 않습니다.</p>
 
-<h2>7. 변경</h2>
+<h2>8. 변경</h2>
 <p>이 방침을 바꾸면 이 페이지에 시행일과 함께 게시합니다.</p>
 
 <hr id="en">
 
 <h1>Privacy Policy</h1>
-<p class="meta">Effective: December 10, 2026 · Contact: <a href="mailto:support@shinjinho.com">support@shinjinho.com</a></p>
+<p class="meta">Effective: December 11, 2026 · Contact: <a href="mailto:support@shinjinho.com">support@shinjinho.com</a></p>
 
 <h2>1. No developer server</h2>
 <p>PicParcel has no server run by the developer. It does not send your photos, account information or usage history to the developer, and it uses no advertising, analytics or tracking tools.</p>
@@ -105,17 +115,27 @@
 </ul>
 <p>This information is deleted when you delete the app. It may be included in iOS backups.</p>
 
-<h2>5. Retention and deletion</h2>
+<h2>5. Data protection</h2>
+<ul>
+  <li>PicParcel has no server of its own. Google user data moves only between your iPhone and Google and is never sent to the developer or any third party.</li>
+  <li>All communication with Google is encrypted with HTTPS (TLS).</li>
+  <li>Google authentication tokens are stored in the iOS Keychain as this-device-only items (never migrated to another device) and cannot be read before the device is first unlocked.</li>
+  <li>Files the app writes are protected by iOS Data Protection (encryption tied to the device passcode). Images and videos received from Google Photos are kept only in memory and never written to files.</li>
+  <li>Hidden photos are encrypted with AES-GCM; their keys are protected by the Secure Enclave.</li>
+  <li>App logs never contain authentication tokens or photo content.</li>
+</ul>
+
+<h2>6. Retention and deletion</h2>
 <ul>
   <li>Disconnecting an account in Settings deletes its stored tokens and records from the device and asks Google to revoke access. If revocation cannot be confirmed, the app tells you.</li>
   <li>Photos uploaded to Google Photos stay in your Google account. You can delete them in the Google Photos app or on the web.</li>
   <li>You can revoke PicParcel's access at any time under <a href="https://myaccount.google.com/connections">Third-party connections</a> in your Google Account.</li>
 </ul>
 
-<h2>6. Children</h2>
+<h2>7. Children</h2>
 <p>PicParcel is not directed at children.</p>
 
-<h2>7. Changes</h2>
+<h2>8. Changes</h2>
 <p>If this policy changes, the new version will be posted on this page with its effective date.</p>
 </main>
 <footer>© 2026 Shin Jinho · <a href="mailto:support@shinjinho.com">support@shinjinho.com</a></footer>
