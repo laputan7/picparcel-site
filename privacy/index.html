@@ -57,7 +57,7 @@
   <li>PicParcel은 자체 서버가 없습니다. Google 사용자 데이터는 사용자의 iPhone과 Google 사이에서만 오가며 개발자나 제3자에게 전송되지 않습니다.</li>
   <li>Google과의 모든 통신은 HTTPS(TLS)로 암호화합니다.</li>
   <li>Google 인증 토큰은 iOS 키체인에 이 기기 전용(다른 기기로 옮겨지지 않음)으로 저장하고, 기기를 처음 잠금 해제하기 전에는 읽을 수 없습니다.</li>
-  <li>앱이 기기에 쓰는 파일은 iOS 데이터 보호(기기 암호와 연동된 암호화)로 보호합니다. Google 포토에서 받은 이미지와 동영상은 메모리에만 두고 파일로 쓰지 않습니다.</li>
+  <li>앱이 기기에 쓰는 파일은 iOS 데이터 보호(기기 암호와 연동된 암호화)로 보호합니다. Google 포토에서 받은 화면 표시용 이미지와 동영상은 메모리에만 둡니다. 사용자가 iPhone에 저장하거나 사진 정보를 열 때만 임시 파일로 받아 처리 직후 삭제합니다.</li>
   <li>숨긴 사진은 AES-GCM으로 암호화하고, 키는 Secure Enclave로 보호합니다.</li>
   <li>앱 로그에는 인증 토큰이나 사진 내용을 기록하지 않습니다.</li>
 </ul>
@@ -120,7 +120,7 @@
   <li>PicParcel has no server of its own. Google user data moves only between your iPhone and Google and is never sent to the developer or any third party.</li>
   <li>All communication with Google is encrypted with HTTPS (TLS).</li>
   <li>Google authentication tokens are stored in the iOS Keychain as this-device-only items (never migrated to another device) and cannot be read before the device is first unlocked.</li>
-  <li>Files the app writes are protected by iOS Data Protection (encryption tied to the device passcode). Images and videos received from Google Photos are kept only in memory and never written to files.</li>
+  <li>Files the app writes are protected by iOS Data Protection (encryption tied to the device passcode). Images and videos received from Google Photos for display are kept only in memory. Only when you save an item to your iPhone or open its photo details is it downloaded to a temporary file, which is deleted right after processing.</li>
   <li>Hidden photos are encrypted with AES-GCM; their keys are protected by the Secure Enclave.</li>
   <li>App logs never contain authentication tokens or photo content.</li>
 </ul>
