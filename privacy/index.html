@@ -15,7 +15,7 @@
 <p class="lang"><a href="#en">English</a></p>
 
 <h1>개인정보처리방침</h1>
-<p class="meta">시행일: 2026년 12월 11일 · 문의: <a href="mailto:support@shinjinho.com">support@shinjinho.com</a></p>
+<p class="meta">시행일: 2026년 12월 12일 · 문의: <a href="mailto:support@shinjinho.com">support@shinjinho.com</a></p>
 
 <h2>1. 개발자 서버가 없습니다</h2>
 <p>PicParcel에는 개발자가 운영하는 서버가 없습니다. 사진, 계정 정보, 사용 기록을 개발자에게 보내지 않으며 광고·분석·추적 도구를 쓰지 않습니다.</p>
@@ -41,7 +41,7 @@
   <li><code>drive.appdata</code>: 저장공간 사용량을 읽습니다. 파일을 만들거나 읽지 않습니다.</li>
 </ul>
 <p>PicParcel의 Google API 정보 사용 및 다른 앱으로의 전송은 제한적 사용(Limited Use) 요구사항을 포함한 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 서비스 사용자 데이터 정책</a>을 따릅니다. Google 사용자 데이터를 광고에 쓰거나 다른 사람에게 판매·전송하지 않으며, 사람이 열람하지 않습니다. AI·머신러닝 모델 학습에도 쓰지 않습니다.</p>
-<p>Google 포토 미리보기 이미지는 메모리에만 최대 60분 보관하고 기기에 저장하지 않습니다.</p>
+<p>Google 포토 미리보기 이미지는 메모리에만 최대 60분 보관하고 기기에 저장하지 않습니다. PicParcel로 올린 사진은 원본 화질로 저장되어 사용자의 Google 계정 저장공간을 사용합니다.</p>
 
 <h2>4. 기기에 저장하는 정보</h2>
 <ul>
@@ -57,7 +57,7 @@
   <li>PicParcel은 자체 서버가 없습니다. Google 사용자 데이터는 사용자의 iPhone과 Google 사이에서만 오가며 개발자나 제3자에게 전송되지 않습니다.</li>
   <li>Google과의 모든 통신은 HTTPS(TLS)로 암호화합니다.</li>
   <li>Google 인증 토큰은 iOS 키체인에 이 기기 전용(다른 기기로 옮겨지지 않음)으로 저장하고, 기기를 처음 잠금 해제하기 전에는 읽을 수 없습니다.</li>
-  <li>앱이 기기에 쓰는 파일은 iOS 데이터 보호(기기 암호와 연동된 암호화)로 보호합니다. Google 포토에서 받은 화면 표시용 이미지와 동영상은 메모리에만 둡니다. 사용자가 iPhone에 저장하거나 사진 정보를 열 때만 임시 파일로 받아 처리 직후 삭제합니다.</li>
+  <li>앱이 기기에 쓰는 파일은 iOS 데이터 보호(기기 암호와 연동된 암호화)로 보호합니다. Google 포토에서 받은 화면 표시용 이미지와 동영상은 메모리에만 둡니다. 사용자가 iPhone에 저장할 때만 임시 파일로 받아 사진 보관함에 넘긴 직후 삭제합니다.</li>
   <li>숨긴 사진은 AES-GCM으로 암호화하고, 키는 Secure Enclave로 보호합니다.</li>
   <li>앱 로그에는 인증 토큰이나 사진 내용을 기록하지 않습니다.</li>
 </ul>
@@ -78,7 +78,7 @@
 <hr id="en">
 
 <h1>Privacy Policy</h1>
-<p class="meta">Effective: December 11, 2026 · Contact: <a href="mailto:support@shinjinho.com">support@shinjinho.com</a></p>
+<p class="meta">Effective: December 12, 2026 · Contact: <a href="mailto:support@shinjinho.com">support@shinjinho.com</a></p>
 
 <h2>1. No developer server</h2>
 <p>PicParcel has no server run by the developer. It does not send your photos, account information or usage history to the developer, and it uses no advertising, analytics or tracking tools.</p>
@@ -104,7 +104,7 @@
   <li><code>drive.appdata</code>: read storage usage. PicParcel does not create or read any files.</li>
 </ul>
 <p>PicParcel's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. Google user data is never used for advertising, sold or transferred to others, read by humans, or used to train AI or machine learning models.</p>
-<p>Google Photos preview images are kept in memory for at most 60 minutes and never written to the device.</p>
+<p>Google Photos preview images are kept in memory for at most 60 minutes and never written to the device. Photos uploaded with PicParcel are stored in original quality and count toward your Google Account storage.</p>
 
 <h2>4. Information stored on the device</h2>
 <ul>
@@ -120,7 +120,7 @@
   <li>PicParcel has no server of its own. Google user data moves only between your iPhone and Google and is never sent to the developer or any third party.</li>
   <li>All communication with Google is encrypted with HTTPS (TLS).</li>
   <li>Google authentication tokens are stored in the iOS Keychain as this-device-only items (never migrated to another device) and cannot be read before the device is first unlocked.</li>
-  <li>Files the app writes are protected by iOS Data Protection (encryption tied to the device passcode). Images and videos received from Google Photos for display are kept only in memory. Only when you save an item to your iPhone or open its photo details is it downloaded to a temporary file, which is deleted right after processing.</li>
+  <li>Files the app writes are protected by iOS Data Protection (encryption tied to the device passcode). Images and videos received from Google Photos for display are kept only in memory. Only when you save an item to your iPhone is it downloaded to a temporary file, which is deleted right after it is handed to the Photos library.</li>
   <li>Hidden photos are encrypted with AES-GCM; their keys are protected by the Secure Enclave.</li>
   <li>App logs never contain authentication tokens or photo content.</li>
 </ul>
